@@ -505,8 +505,15 @@ body.open {
 .bca-data-list__top {
   display: block;
 }
+.bca-table-listup__thead-th,
+.bca-table-listup__tbody-td--actions {
+  white-space: nowrap;
+}
 .bca-table-listup__tbody-td {
-  text-wrap: nowrap;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
+  max-width: 280px;
 }
 .bca-panel-box {
   padding: 20px !important;
