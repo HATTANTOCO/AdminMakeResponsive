@@ -98,10 +98,10 @@ body {
   transition: none !important;
 }
 
-/* ツールバーのロゴテキストをアイコン化 */
+/* ツールバーのロゴテキストを houseアイコンに変更（管理画面ログインユーザーの場合） */
 .bca-toolbar .bca-toolbar__logo-text::before {
   content: "";
-  font-size:0;
+  font-size: 0;
   width: 18px !important;
   height: 18px !important;
   display: block !important;
@@ -112,13 +112,10 @@ body {
   mask-position: center;
 }
 
-/**
-* ツールバーのロゴテキストをフロント認証時はuserアイコンに変更可能とするため
-* toolbar.phpの修正要
-*/
-.bca-toolbar .bca-toolbar__logo-link.logo-front .bca-toolbar__logo-text::before {
+/* ツールバーのロゴテキストを userアイコンに変更（フロント認証時：ロゴシンボル画像出力がない場合） */
+.bca-toolbar .bca-toolbar__logo-link > .bca-toolbar__logo-text:first-child::before {
   content: "";
-  font-size:0;
+  font-size: 0;
   width: 18px !important;
   height: 18px !important;
   display: block !important;
